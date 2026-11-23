@@ -5,8 +5,6 @@
 A small independent studio in Tokyo. Browser extensions, an Outlook add-in,
 desktop tools, and a programming language.
 
-東京の小さな開発スタジオです。ブラウザ拡張、Outlook アドイン、デスクトップツール、プログラミング言語を作っています。
-
 [Website](https://www.avishaikofun.com/) ·
 [Portfolio and tech radar](https://hjosugi.github.io/hjosugi-hub/)
 
@@ -29,35 +27,3 @@ desktop tools, and a programming language.
 | **[touchpad-snap](https://github.com/hjosugi/touchpad-snap)** | Switch between windows of one app with hotkeys and touchpad swipes | GNOME, Windows |
 | **[Iroha Zip](https://github.com/hjosugi/iroha-zip)** · [site](https://hjosugi.github.io/iroha-zip/) | Archive tool that isolates extraction in an AppContainer | Windows |
 | **[Iroha PDF](https://github.com/hjosugi/iroha-pdf)** | Local-first PDF workspace | Mobile, desktop |
-
-## Developer tools
-
-- **[sql-dialect-fmt](https://github.com/hjosugi/sql-dialect-fmt)**: formatter and language server for Snowflake and Databricks SQL ([site](https://hjosugi.github.io/sql-dialect-fmt/), [crates.io](https://crates.io/crates/sql-dialect-fmt))
-- **[FrostBuild](https://github.com/hjosugi/frost-build)**: Rust build engine for incremental builds in large monorepos
-- **[spring-chat](https://github.com/hjosugi/spring-chat)**: an AI chat for Spring Boot 4 and Thymeleaf, over SSE or WebSocket
-- **[Rust Ownership Lens](https://github.com/hjosugi/rust-lens)**: VS Code extension that explains ownership and lifetime errors
-- **[iroha-reader-cli](https://github.com/hjosugi/iroha-reader-cli)**: reads md / pdf / txt out loud, with synced subtitles
-
-## Kofun
-
-[Kofun](https://github.com/kofun-lang/kofun) is an experimental programming
-language with a bootstrap written in Kofun and direct ELF64 backends for
-x86-64 and AArch64. The rest of the toolchain lives in
-[kofun-lang](https://github.com/kofun-lang): a package manager, an application
-framework, a VS Code extension, and a tree-sitter grammar.
-[Language site](https://kofun-lang.github.io/kofun/).
-
-## Study material, mostly in Japanese
-
-- **[cloud-hub](https://hjosugi.github.io/cloud-hub/)**: AWS, Azure, Google Cloud, and OCI compared by design boundary and operational responsibility
-- **[Compiler Atlas](https://github.com/hjosugi/compiler)**: a compiler from scratch, from typed SSA IR to LLVM IR to a native executable
-- **[auth-lab](https://hjosugi.github.io/auth-lab/)**: authentication and authorization as bytes, signatures, tickets, and tokens
-- **[kafka-lab](https://github.com/hjosugi/kafka-lab)**: streaming with RisingWave, Flink, Fluss, Materialize, Arroyo, and Iceberg
-- **[payment-basic](https://github.com/hjosugi/payment-basic)**: payment resilience (idempotency, timeouts, circuit breaker) in TypeScript, Go, and Java
-
-## Also
-
-[Kofun Friends](https://github.com/hjosugi/kofun-friends), the pixel-art
-characters in the corner, and
-[Kofun Gallery](https://hjosugi.github.io/kofun-gallery/), a map of burial
-mounds across Japan.
