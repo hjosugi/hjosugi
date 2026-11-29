@@ -27,3 +27,16 @@ desktop tools, and a programming language.
 | **[touchpad-snap](https://github.com/hjosugi/touchpad-snap)** | Switch between windows of one app with hotkeys and touchpad swipes | GNOME, Windows |
 | **[Iroha Zip](https://github.com/hjosugi/iroha-zip)** · [site](https://hjosugi.github.io/iroha-zip/) | Archive tool that isolates extraction in an AppContainer | Windows |
 | **[Iroha PDF](https://github.com/hjosugi/iroha-pdf)** | Local-first PDF workspace | Mobile, desktop |
+
+## Research
+
+Longer write-ups on tools, languages, and design practice, kept in
+[hjosugi/report](https://github.com/hjosugi/report).
+
+| | What it covers |
+| --- | --- |
+| **[Claude Code best practices and MCP gateways](https://github.com/hjosugi/report/tree/main/claude-code-and-mcp)** | Claude Code features, development workflows, and a comparison of Cloudflare and Executor MCP gateways |
+| **[Free database clients and SQL editors](https://github.com/hjosugi/report/tree/main/db-gui-clients)** | Tools for MySQL, Snowflake, and BigQuery, with guidance on which to pick |
+| **[Learning Lean 4](https://github.com/hjosugi/report/tree/main/lean4)** | Language, proofs, compiler, tooling with mathlib, and real applications, with runnable examples |
+| **[Overseas SI specifications and examples](https://github.com/hjosugi/report/tree/main/overseas-si-specs)** | Procurement terms, public design documents, and screen, batch, and API examples |
+| **[t8y2's open-source contributions](https://github.com/hjosugi/report/tree/main/t8y2-oss-contributions)** | Contribution targets and counts verified from public pull requests |
